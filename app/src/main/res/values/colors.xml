@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1976D2</color>      <!-- Xanh dương: nút bấm, thanh tiêu đề -->
+    <color name="thu">#4CAF50</color>          <!-- Xanh lá: khoản thu -->
+    <color name="chi">#F44336</color>          <!-- Đỏ: khoản chi -->
+    <color name="nen">#F5F5F5</color>          <!-- Xám nhạt: nền ứng dụng -->
+    <color name="chu_chinh">#212121</color>
+    <color name="chu_phu">#757575</color>
+    <color name="vien">#BDBDBD</color>
+</resources>
