@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Màu của phần TV1 (đặt file riêng để không đụng colors.xml chung) -->
+    <color name="tv1_primary">#1976D2</color>
+    <color name="tv1_income">#19A66A</color>
+    <color name="tv1_expense">#D94B59</color>
+    <color name="tv1_background">#F5F7FB</color>
+    <color name="tv1_text">#212121</color>
+    <color name="tv1_text_sub">#757575</color>
+    <color name="tv1_border">#BDBDBD</color>
+    <color name="tv1_card_border">#E0E0E0</color>
+</resources>
